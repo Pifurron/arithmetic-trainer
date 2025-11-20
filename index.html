@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arithmetic Trainer</title>
+
+  <!-- Reference your external CSS file (styles.css) -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Analytics / Ad Scripts (optional) -->
+  <script defer data-domain="arithmeticpractice.tiiny.site" src="https://analytics.tiiny.site/js/plausible.js"></script>
+  <script type="text/javascript" src="https://tiiny.host/ad-script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Main Menu -->
+    <div id="menu" class="menu">
+      <h1>Arithmetic Trainer</h1>
+      <button onclick="selectLevel('sum')">Summation</button>
+      <button onclick="selectLevel('subtraction')">Subtraction</button>
+      <button onclick="selectLevel('multiplication')">Multiplication</button>
+      <button onclick="selectLevel('division')">Division</button>
+      <button onclick="selectLevel('mixed')">Mixed Operations</button>
+    </div>
+
+    <!-- Levels Menu -->
+    <div id="levels" class="levels" style="display: none;">
+      <div class="header">
+        <button class="back-arrow" onclick="backToMenu()">←</button>
+        <h2>Select Level</h2>
+      </div>
+      <div class="level-item">
+        <button class="level-button" onclick="startGame(1)">Level 1</button>
+        <button class="scoreboard-button" onclick="showModeHighScores(1)">🏅</button>
+      </div>
+      <div class="level-item">
+        <button class="level-button" onclick="startGame(2)">Level 2</button>
+        <button class="scoreboard-button" onclick="showModeHighScores(2)">🏅</button>
+      </div>
+      <!-- Level 3 -->
+      <div class="level-item">
+        <button class="level-button" onclick="startGame(3)">Level 3</button>
+        <button class="scoreboard-button" onclick="showModeHighScores(3)">🏅</button>
+      </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game" class="game" style="display: none;">
+      <div class="game-header">
+        <button class="back-button" onclick="pauseGame()">←</button>
+        <div id="timer" class="timer">Time: <span id="time">0</span>s</div>
+      </div>
+      <div id="counter" class="counter">0/20</div>
+      <div id="problem" class="problem"></div>
+      <div class="answer-box">
+        <div id="answer">&nbsp;</div>
+        <div class="number-pad">
+          <button onclick="appendNumber(7)">7</button>
+          <button onclick="appendNumber(8)">8</button>
+          <button onclick="appendNumber(9)">9</button>
+          <button onclick="appendNumber(4)">4</button>
+          <button onclick="appendNumber(5)">5</button>
+          <button onclick="appendNumber(6)">6</button>
+          <button onclick="appendNumber(1)">1</button>
+          <button onclick="appendNumber(2)">2</button>
+          <button onclick="appendNumber(3)">3</button>
+          <button onclick="appendNumber('-')">-</button>
+          <button onclick="appendNumber(0)">0</button>
+          <button onclick="clearAnswer()">Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Highscores Screen -->
+    <div id="highscores" class="highscores" style="display: none;">
+      <div class="header">
+        <button class="back-arrow" onclick="backToLevels()">←</button>
+        <h2>High Scores for Level <span id="mode"></span></h2>
+      </div>
+      <ul id="scoreList"></ul>
+    </div>
+
+    <!-- Pause Menu -->
+    <div id="pauseMenu" class="pause-menu" style="display: none;">
+      <h1>PAUSED</h1>
+      <button onclick="resumeGame()">RESUME</button>
+      <button onclick="restartGame()">RESTART</button>
+      <button onclick="quitGame()">MENU</button>
+    </div>
+  </div>
+
+  <!-- Reference your external JavaScript file (script.js) -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+/* ===== styles.css ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to bottom, #644CC4, #B777CB);
+    overflow: hidden; /* Prevents scrolling of the entire page */
+}
+
+.container {
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu h1 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.menu button,
+.levels button,
+.control-button,
+.pause-menu button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    font-size: 16px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.menu button:hover,
+.levels button:hover,
+.control-button:hover,
+.pause-menu button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.level-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.level-item .level-button {
+    flex: 1;
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.level-item .scoreboard-button {
+    flex: 0 0 30px;
+    height: 47px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.scoreboard-button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.back-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.back-arrow {
+    flex: 0 0 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    margin-bottom: 130px;
+    position: relative;
+}
+
+.header h2 {
+    margin: 0 auto;
+    position: relative;
+    color: white;
+    left: 0px; 
+}
+
+.game .timer {
+    font-size: 20px;
+    color: white;
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+#counter {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.game .problem {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.answer-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    overflow: hidden; 
+}
+
+.number-pad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.number-pad button {
+    padding: 20px;
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.number-pad button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+#answer {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: white;
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.highscores h2 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.highscores ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.highscores li {
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 5px 0;
+    font-size: 18px;
+    color: white;
+    border-radius: 10px;
+}
+
+.pause-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.pause-menu h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
